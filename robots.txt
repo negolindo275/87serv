@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /candidatura-enviada
 
-Sitemap: https://87ss.netlify.app/sitemap.xml
+Sitemap: https://87ss.com.br/sitemap.xml
