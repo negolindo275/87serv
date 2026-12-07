@@ -64,7 +64,7 @@ for (const width of [375, 1440]) {
     await page.reload({ waitUntil: 'networkidle' });
     assert.equal(await page.locator('#google-avaliacoes').isVisible(), true);
     assert.equal(await page.locator('#coleta-depoimentos').isVisible(), true);
-    assert.ok((await page.locator('#enviar-depoimento').getAttribute('href')).startsWith('https://wa.me/5541999818412?text='));
+    assert.ok((await page.locator('#enviar-depoimento').getAttribute('href')).startsWith('https://wa.me/554121697509?text='));
     // Foto local e os atributos exigidos; identidade fictícia de teste.
     await page.evaluate(async item => { const modulo = await import('/depoimentos.js'); modulo.renderizarDepoimentos([{ ...item, foto: 'assets/logo-mark.png' }]); }, cartoes[0]);
     const foto = page.locator('#depoimentos img');
